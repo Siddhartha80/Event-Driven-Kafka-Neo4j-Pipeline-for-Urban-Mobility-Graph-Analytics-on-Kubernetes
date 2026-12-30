@@ -1,0 +1,27 @@
+# Data
+*.parquet
+*.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Course-supplied files (not redistributed)
+data_producer.py
+tester.py
+grader.md
+Project*.pdf
+Step-3*/
+k8s/neo4j-service.yaml
+
+# Submission archives
+*.zip
+
+# Windows download markers
+*:Zone.Identifier
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
